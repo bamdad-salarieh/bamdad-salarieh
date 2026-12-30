@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Bamdad
 
-<!--
-**bamdad-salarieh/bamdad-salarieh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software for real-time and safety-critical systems, and I'm now focusing on machine learning.
 
-Here are some ideas to get you started:
+- **Now:** M.S. in Computer Science at Georgia Tech (OMSCS), focused on machine learning
+- **Work:** Head of Software Engineering, leading embedded software for fire alarm systems
+- **Before:** power-system simulation in C and Fortran, with 10 published papers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm working on
+- Detecting events in noisy time series, using data I labelled by hand *(coming in 2027)*
+- Learning to build and train deep learning models in PyTorch
+
+### Tools
+Python · NumPy · pandas · scikit-learn · C · MATLAB · Git
+
+### Contact
+[LinkedIn](https://linkedin.com/in/bamdad-salarieh)
